@@ -106,3 +106,4 @@ class AnimationTool_UI(QWidget):
     def create_step_spinbox(self):
         self.step_spinbox = QSpinBox()
         self.step_spinbox.setRange(1,2000)
+# correction

@@ -83,3 +83,4 @@ class Animator():
         for axis in ["X","Y","Z"]:
             cmds.setKeyframe(selection_group, attribute=f"{parameter}{axis}", time=current_time, value=value_group[axis])
 
+# correction
